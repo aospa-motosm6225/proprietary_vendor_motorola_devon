@@ -3314,6 +3314,7 @@ PRODUCT_PACKAGES += \
     libvidhance_stabilizer \
     vendor.egistecbix.hardware.fingerprint@4.0 \
     STFlashTool \
+    capsense_reset \
     android.hardware.biometrics.fingerprint@2.1-service-ets \
     android.hardware.biometrics.fingerprint@2.1-service-fpc \
     thermal-engine
