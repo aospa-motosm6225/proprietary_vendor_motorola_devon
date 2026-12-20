@@ -5,7 +5,6 @@
 soong_namespace {
     imports: [
         "vendor/motorola/sm6225-common",
-        "vendor/qcom/opensource/display",
     ],
 }
 
