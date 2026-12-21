@@ -3165,6 +3165,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/devon/proprietary/vendor/firmware/aw9610x_0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw9610x_0.bin \
     vendor/motorola/devon/proprietary/vendor/firmware/aw_skt.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw_skt.bin \
     vendor/motorola/devon/proprietary/vendor/firmware/focaltech-txd-ft8726-02-0000-devon.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech-txd-ft8726-02-0000-devon.bin \
+    vendor/motorola/devon/proprietary/vendor/firmware/focaltech-txd-ft8726-02-0000-devon.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech_ts_fw_txd.bin \
     vendor/motorola/devon/proprietary/vendor/firmware/st21nfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st21nfc_fw.bin \
     vendor/motorola/devon/proprietary/vendor/firmware/st21nfc_fw7.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st21nfc_fw7.bin \
     vendor/motorola/devon/proprietary/vendor/firmware/tm_novatek_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tm_novatek_ts_fw.bin \
